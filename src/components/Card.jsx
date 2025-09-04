@@ -4,7 +4,7 @@ function Card({ menuItem }) {
 
             <img 
                 src={menuItem.imageURL} 
-                className="object-cover h-[200px] w-full transition-transform duration-500 group-hover:scale-105" 
+                className="object-cover h-[200px] w-full transition-transform duration-400 group-hover:scale-105" 
                 alt={menuItem.name} 
             />
 

@@ -2,8 +2,8 @@ function Hero() {
     return (
         <>
             <div className="flex items-center mb-12 gap-12">
-                <div className="flex-1 rounded-lg overflow-hidden shadow-lg">
-                    <img src="src\assets\cafe-image.webp" className="w-full h-auto block"></img>
+                <div className="flex-1 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transform transition duration-500 hover:-translate-y-1">
+                    <img src="assets\cafe-image.webp" className="w-full h-auto block "></img>
                 </div>
 
                 <div className="flex-1">
