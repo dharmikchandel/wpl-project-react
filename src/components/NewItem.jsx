@@ -1,3 +1,5 @@
+//used AI in this because was new to State Management of input fields
+
 import { useState } from "react";
 
 const initialFormState = {
@@ -30,7 +32,7 @@ export function NewItem({ onClose }) {
     }
 
     return(
-        <div className="fixed inset-0 bg-black/20 backdrop-blur-sm flex items-center justify-center p-4 z-50 font-['cormorant-garamond']">
+        <div className="fixed inset-0 bg-black/20 backdrop-blur-sm flex items-center justify-center p-4 z-50 cormorant-garamond">
             <div className="bg-[#f5f2e9] p-8 rounded-xl shadow-2xl max-w-lg w-full transform transition-all duration-300 scale-100 opacity-100">
                 <h2 className="text-3xl text-[#8a9a5b] font-bold mb-6 text-center">Add New Item</h2>
                 <form onSubmit={handleSubmit} className="space-y-4">
@@ -69,7 +71,7 @@ export function NewItem({ onClose }) {
                             placeholder="Item Description" 
                             value={item.description} 
                             onChange={handleChange} 
-                            rows="4" // Added rows for better textarea appearance
+                            rows="4"
                             className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#8a9a5b] focus:border-transparent transition duration-200 text-gray-800 bg-white resize-y"
                         ></textarea>
                     </div>
